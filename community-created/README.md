@@ -11,3 +11,5 @@ or newer. Contributed by Gilly (NWRA); the method is described in Gilly & Cranme
 2025, Solar Physics, [doi:10.1007/s11207-025-02578-x](https://doi.org/10.1007/s11207-025-02578-x).
 
 - renderpunch.py is a tool for rendering PUNCH images as a movie by Craig DeForest
+
+- ptm_postprocessing/ contains some python code and a Jupyter notebook to utilize renderpunch for some PTM postprocessing.
